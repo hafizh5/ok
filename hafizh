@@ -1,0 +1,14 @@
+def main():
+    ucapan = [
+        "Haii Lala",
+        "Maaf yaa kalo aku ada salah terus bikin kamu ngambek/badmood",
+        "Aku bener-bener minta maaf atas kesalahan aku",
+        "Oiyaa semangatt ya PPKnya"
+    ]
+    
+    for teks in ucapan:
+        input("Tekan Enter untuk lanjut...")
+        print(teks)
+
+if __name__ == "__main__":
+    main()
